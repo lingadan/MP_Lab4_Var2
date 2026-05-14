@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Эльдорадо — умные товары для дома</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="shortcut icon" href="img/ShortIcon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+</head>
+<body>
+<div class="header">
+    <div class="container">
+        <div class="nav">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo.png" alt="Эльдорадо" class="logoTwo"></a>
+            </div>
+            <div class="burger" id="burger">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="price.html">Цены</a></li>
+                <li><a href="we.html">О нас</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="fotorama" data-width="100%" data-swipe="false" data-autoplay="3000" data-transition="crossfade">
+        <img src="img/maingalery.jpg">
+        <img src="img/maingalery4.jpg">
+        <img src="img/maingalery2.jpg">
+        <img src="img/maingalery3.jpg">
+        <img src="img/maingalery1.jpg">
+    </div>
+
+    <div class="mainmain">
+        <h1 class="page-title">Рекламная страница Эльдорадо</h1>
+        <p>Лучшие умные товары для вашего дома. Гаджеты, которые делают жизнь проще и удобнее.</p>
+        <p>Акции, гарантия, быстрая доставка.</p>
+    </div>
+</div>
+
+<div class="footer">
+    <div class="footer-main">
+        <div class="footer-header-main">
+            <p class="footer-header"><a href="https://www.eldorado.ru/help/">Покупателю</a></p>
+            <p><a href="#" id="fftwo">Как зарегистрироваться</a></p>
+            <p><a href="#" id="fftwo">Как сделать заказ</a></p>
+            <p><a href="#" id="fftwo">Оплата</a></p>
+            <p><a href="#" id="fftwo">Доставка</a></p>
+            <p><a href="#" id="fftwo">Самовывоз</a></p>
+            <p><a href="#" id="fftwo">Сервисная служба</a></p>
+            <p><a href="#" id="fftwo">Обмен и возврат</a></p>
+        </div>
+        <div class="footer-header-main">
+            <p class="footer-header"><a href="#">Информация</a></p>
+            <p><a href="#" id="fftwo">Адреса магазинов</a></p>
+            <p><a href="#" id="fftwo">Адреса пунктов выдачи</a></p>
+            <p><a href="#" id="fftwo">Контакты</a></p>
+            <p><a href="#" id="fftwo">Гарантии</a></p>
+            <p><a href="#" id="fftwo">Кредит</a></p>
+            <p><a href="#" id="fftwo">Бонусная программа</a></p>
+            <p><a href="#" id="fftwo">Эльдоблог</a></p>
+            <p><a href="#" id="fftwo">Уценённая техника оптом</a></p>
+            <p><a href="#" id="fftwo">Гарантия продавца</a></p>
+        </div>
+        <div class="footer-header-main">
+            <p class="footer-header"><a href="#">Компания</a></p>
+            <p><a href="#" id="fftwo">Поставщикам</a></p>
+            <p><a href="#" id="fftwo">Тендеры</a></p>
+            <p><a href="#" id="fftwo">Эльдобизнес</a></p>
+            <p><a href="#" id="fftwo">Арендодателям</a></p>
+            <p><a href="#" id="fftwo">Арендаторам</a></p>
+            <p><a href="#" id="fftwo">Благотворительность</a></p>
+            <p><a href="#" id="fftwo">Экологические инициативы</a></p>
+            <p><a href="#" id="fftwo">Партнерская программа</a></p>
+        </div>
+    </div>
+</div>
+<div class="footerf">
+    <div class="footer-mainf">
+        <span class="ff">© Эльдорадо, 2006—2026</span>
+        <span class="ff"><a href="#" id="fff">Политика конфиденциальности</a></span>
+        <span class="ff"><a href="#" id="fff">Публичная оферта</a></span>
+        <span class="ff"><a href="#" id="fff">Карта сайта</a></span>
+    </div>
+</div>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/fotorama/4.6.4/fotorama.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fotorama/4.6.4/fotorama.js"></script>
+<script>
+    // Бургер-меню
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('navLinks');
+    if (burger && navLinks) {
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    }
+</script>
+</body>
+</html>

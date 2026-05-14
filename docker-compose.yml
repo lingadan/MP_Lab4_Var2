@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: eldorado-backend
+    ports:
+      - "8010:8010"
+    volumes:
+      # Монтируем всю папку backend в workspace, чтобы пути импортов совпадали
+      - ./backend:/workspace/backend
+      - ./db:/db
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: eldorado-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
